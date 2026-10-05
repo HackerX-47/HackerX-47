@@ -26,9 +26,9 @@
 name: Omkar
 located_in: [Dhanbad, India 🇮🇳]
 position: [Undergrad]
-education: [Bachelor in Mathematics And Computing]
+education: [BTech in Mathematics And Computing]
 region: [NIT Durgapur]
-currently_learning: [C++]
+currently_learning: [LLMs]
 hobbies: [Sleeping, Building Side Projects, Badminton]
 ```
 ---
@@ -36,8 +36,8 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 ### About Me
 
 - Passionate about **Computer Science** & **Mathematics**: exploring AI, system design, and web development  
-- Love solving **Leetcode & Math problems**
-- Enjoy **traveling** and learning about new topics  
+- Love solving **Codeforces & Math problems**
+- Enjoy **traveling** and **learning** about new topics  
 - Aiming for top-tier tech roles with strong self-learning & discipline
   
 <br clear="left"/>
@@ -48,7 +48,7 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 <!-- Tech Icons -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ps,c,cpp,html,py" />
+    <img src="https://skillicons.dev/icons?i=ps,c,cpp,html,py,r" />
   </a>
 </p>
 
@@ -58,7 +58,7 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 <!-- Tech Icons -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,git,vscode,windows,linux,ubuntu,anaconda" /> 
+    <img src="https://skillicons.dev/icons?i=github,git,vscode,vim,notion,windows,linux,ubuntu,powershell,bash,anaconda,stackoverflow,replit" /> 
   </a>
 </p>
 
@@ -66,10 +66,10 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 
 ### Project Highlight
 Here are some small projects made by me:
-- 🔢 [mnist-neural-network](https://github.com/HackerX-47/mnist-neural-network)
-- 🧠 [Guess the Number](https://github.com/HackerX-47/C-Mini-Projects/tree/main/Guess_the_Number)
-- ❌ [Tic-Tac-Toe](https://github.com/HackerX-47/C-Mini-Projects/tree/main/Tic-Tac-Toe_Game)
-- 🧮 [Matrix calculator](https://github.com/HackerX-47/C-Mini-Projects/tree/main/Matrix_Calculator)
+- [mnist-neural-network](https://github.com/HackerX-47/mnist-neural-network)
+- [codeforces-analyst](https://github.com/HackerX-47/codeforces-cli)
+- [github-health-checker-cli](https://github.com/HackerX-47/github-health-check-cli)
+- [Tic-Tac-Toe game](https://github.com/HackerX-47/C-Mini-Projects/tree/main/Tic-Tac-Toe_Game)
 
 ---
 
@@ -87,6 +87,16 @@ Here are some small projects made by me:
     width="35px"
     src="https://img.icons8.com/color/48/gmail-new.png"
   />
+</a>
+<!-- Discord -->
+<a href="https://discord.com/users/851481135874965544" target="_blank">
+  <img align="left" alt="Omkar's Discord" width="35px" 
+       src="https://skillicons.dev/icons?i=discord" />
+</a>
+<!-- DevTo -->
+<a href="https://dev.to/hackerx47" target="_blank">
+  <img align="left" alt="Omkar's Devto" width="35px" 
+       src="https://skillicons.dev/icons?i=devto" />
 </a>
 
 <br><br>
