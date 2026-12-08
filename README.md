@@ -28,14 +28,14 @@ located_in: [Dhanbad, India 🇮🇳]
 position: [Undergrad]
 education: [BTech in Mathematics And Computing]
 region: [NIT Durgapur]
-currently_learning: [LLMs]
+currently_learning: [Backend Dev]
 hobbies: [Sleeping, Building Side Projects, Badminton]
 ```
 ---
 
 ### About Me
 
-- Passionate about **Computer Science** & **Mathematics**: exploring AI, system design, and web development  
+- Passionate about **Computer Science** & **Mathematics**: exploring AI, ML, and web development  
 - Love solving **Codeforces & Math problems**
 - Enjoy **traveling** and **learning** about new topics  
 - Aiming for top-tier tech roles with strong self-learning & discipline
