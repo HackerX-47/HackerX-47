@@ -48,7 +48,7 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 <!-- Tech Icons -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ps,c,cpp,html,py,r" />
+    <img src="https://skillicons.dev/icons?i=ps,c,cpp,html,py,r,fastapi,sqlite,postgres," />
   </a>
 </p>
 
@@ -58,7 +58,7 @@ hobbies: [Sleeping, Building Side Projects, Badminton]
 <!-- Tech Icons -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,git,vscode,vim,notion,windows,linux,ubuntu,powershell,bash,anaconda,stackoverflow,replit" /> 
+    <img src="https://skillicons.dev/icons?i=github,git,vscode,vim,notion,windows,linux,ubuntu,powershell,bash,anaconda,stackoverflow,replit,docker" /> 
   </a>
 </p>
 
